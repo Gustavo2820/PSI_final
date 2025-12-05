@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pedido — Verde+</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="../index.html">
+          <span class="brand-dot"></span>
+          <span class="ms-2 fw-bold text-success">Verde+</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="carbon-calculadora.html">Calculadora</a></li>
+            <li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li>
+            <li class="nav-item">
+              <a class="btn btn-success ms-2 position-relative" href="carrinho.html">Carrinho
+                <span class="badge bg-white text-success rounded-pill position-absolute top-0 start-100 translate-middle cart-count">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="py-5">
+      <div class="container">
+        <div class="card p-4 shadow-sm">
+          <h3 class="text-success">Pedido confirmado</h3>
+          <p class="small-muted">Pedido #<strong>VP-20251234</strong> — Pago via Pix</p>
+          <div class="row">
+            <div class="col-md-6">
+              <h6>Detalhes</h6>
+              <p>Valor total: <strong>R$ 69,80</strong></p>
+              <p>Frete: Frete ecológico</p>
+              <p>Data: 04/12/2025</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+              <a href="relatorio.html" class="btn btn-outline-success">Ver relatório ambiental</a>
+              <a href="rastreamento.html" class="btn btn-success ms-2">Acompanhar entrega</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="py-4 bg-white border-top">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="text-muted">© 2025 Verde+</div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/app.js"></script>
+  </body>
+</html>
